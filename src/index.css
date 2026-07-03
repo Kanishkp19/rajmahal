@@ -797,7 +797,7 @@ em { font-style: italic; color: var(--c-gold); }
 
 .cinema {
   position: relative;
-  height: 340vh;
+  height: 260vh;          /* 260−100 = 160vh of scroll; curtains clear at ~109vh */
   background: var(--c-maroon-3);
 }
 
@@ -823,64 +823,108 @@ em { font-style: italic; color: var(--c-gold); }
 .cinema__svg { display: block; }
 .cinema__video { object-position: center; }
 
+/* Cinematic scrim — strong top/bottom, solid band in the center for text */
 .cinema__scrim {
   position: absolute;
   inset: 0;
-  /* Stronger gradient — ensures text legibility at all scroll stages */
   background:
     linear-gradient(180deg,
-      rgba(20, 13, 10, 0.72) 0%,
-      rgba(20, 13, 10, 0.28) 35%,
-      rgba(20, 13, 10, 0.28) 60%,
-      rgba(20, 13, 10, 0.78) 100%
+      rgba(10, 6, 4, 0.82) 0%,
+      rgba(10, 6, 4, 0.55) 28%,
+      rgba(10, 6, 4, 0.50) 60%,
+      rgba(10, 6, 4, 0.88) 100%
     );
   z-index: 3;
 }
 
+/* ── Content column ── */
 .cinema__content {
-  position: relative;
+  position: absolute;
+  inset: 0;
   z-index: 4;
-  text-align: center;
-  color: var(--c-ivory);
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 22px;
-  padding: 0 24px;
+  justify-content: center;
+  gap: clamp(36px, 5vh, 60px);
+  padding: 0 clamp(24px, 6vw, 96px);
+  text-align: center;
+  color: var(--c-ivory);
+}
+
+/* ── Hero block: eyebrow + title + divider + tagline + unit ── */
+.cinema__hero-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;                 /* spacing handled per-element */
 }
 
 .cinema__eyebrow {
   font-family: var(--font-label);
-  font-size: clamp(0.62rem, 1vw, 0.78rem);
-  letter-spacing: 0.46em;
+  font-size: clamp(0.6rem, 0.9vw, 0.78rem);
+  letter-spacing: 0.42em;
   text-transform: uppercase;
-  color: var(--c-gold-soft);       /* warm Burnished Gold — pops against dark */
-  text-shadow: 0 1px 12px rgba(0,0,0,0.6);
+  color: var(--c-gold-soft);
+  text-shadow: 0 1px 16px rgba(0,0,0,0.9), 0 0 40px rgba(0,0,0,0.7);
+  margin-bottom: clamp(16px, 2vh, 24px);
 }
 
+/* Main hotel name — grand centrepiece */
 .cinema__title {
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: clamp(2.8rem, 9vw, 7rem);
-  line-height: 0.95;
-  letter-spacing: 0.04em;
-  /* Explicitly override the global h1/h2 mahogany color — hero is always dark */
+  font-size: clamp(3rem, 9vw, 7rem);
+  line-height: 0.9;
+  letter-spacing: 0.06em;
   color: #FFFFFF;
   text-shadow:
-    0 2px 40px rgba(0, 0, 0, 0.55),
-    0 1px 8px rgba(0, 0, 0, 0.35);
+    0 4px 60px rgba(0, 0, 0, 0.80),
+    0 2px 16px rgba(0, 0, 0, 0.60),
+    0 0 80px rgba(0, 0, 0, 0.40);
+  margin-bottom: clamp(18px, 2.4vh, 30px);
 }
 
-.cinema__sub {
+/* Thin gold rule under the name */
+.cinema__rule-divider {
+  width: clamp(48px, 8vw, 96px);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--c-gold-soft), transparent);
+  margin-bottom: clamp(18px, 2.4vh, 28px);
+}
+
+/* Tagline — italic Cormorant, highly readable */
+.cinema__tagline {
   font-family: var(--font-display);
   font-style: italic;
-  font-size: clamp(1.05rem, 2vw, 1.5rem);
-  /* Warm sand — readable on dark scrim, softer than pure white */
-  color: #EBD8C8;
-  text-shadow: 0 1px 16px rgba(0, 0, 0, 0.5);
-  letter-spacing: 0.02em;
+  font-size: clamp(1rem, 1.8vw, 1.5rem);
+  color: rgba(255, 245, 235, 0.96);
+  text-shadow: 0 2px 24px rgba(0,0,0,0.90), 0 1px 6px rgba(0,0,0,0.70);
+  letter-spacing: 0.03em;
+  line-height: 1.4;
+  margin-bottom: clamp(8px, 1.2vh, 14px);
 }
 
+/* "A Unit of Thakurji Baraat Ghar" — small all-caps */
+.cinema__unit {
+  font-family: var(--font-label);
+  font-size: clamp(0.54rem, 0.78vw, 0.7rem);
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(235, 216, 200, 0.78);
+  text-shadow: 0 1px 12px rgba(0,0,0,0.85);
+}
+
+/* ── CTA buttons row ── */
+.cinema__cta-block {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Scroll hint ── */
 .cinema__scrollhint {
   position: absolute;
   bottom: 38px;
@@ -891,13 +935,13 @@ em { font-style: italic; color: var(--c-gold); }
   flex-direction: column;
   align-items: center;
   gap: 10px;
-  color: rgba(235, 216, 200, 0.75);   /* warm sand, slightly dim */
+  color: rgba(235, 216, 200, 0.65);
 }
 
 .cinema__scrollhint span {
   font-family: var(--font-label);
-  font-size: 0.6rem;
-  letter-spacing: 0.32em;
+  font-size: 0.58rem;
+  letter-spacing: 0.36em;
   text-transform: uppercase;
 }
 
@@ -918,10 +962,11 @@ em { font-style: italic; color: var(--c-gold); }
   animation: scrollDrop 2.2s var(--ease-soft) infinite;
 }
 @keyframes scrollDrop {
-  0% { top: -100%; }
-  60% { top: 100%; }
+  0%   { top: -100%; }
+  60%  { top: 100%; }
   100% { top: 100%; }
 }
+
 
 /* ============================================================
    Page hero (non-home pages)

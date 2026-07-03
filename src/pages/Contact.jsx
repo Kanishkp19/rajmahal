@@ -110,7 +110,7 @@ function EnquiryForm() {
           <option value="deluxe">Deluxe Room — Garden View · ₹3,360/night</option>
           <option value="super-deluxe">Super Deluxe Room — City View · ₹3,720/night</option>
           <option value="suite">Suite Room — City View · ₹4,300/night</option>
-          <option value="rajmahal-suite">Rajmahal Suite — Bay View · ₹4,500/night</option>
+          <option value="somavilas-suite">Somavilas Suite — Bay View · ₹4,500/night</option>
         </select>
       </Field>
 
@@ -145,8 +145,8 @@ export default function Contact() {
     <>
       <PageHero
         crumb="Location & Contact"
-        title="Find Us in Suratgarh, Rajasthan"
-        lede="We are on the Suratgarh to Badopal Road, three kilometres from Suratgarh Junction — write or call to plan your stay."
+        title="Find Us in Jaipur, Rajasthan"
+        lede="We are on Tonk Road, six kilometres from Jaipur Junction — write or call to plan your stay."
       />
 
       <section className="section section--maroon">
@@ -198,7 +198,7 @@ export default function Contact() {
                     allowFullScreen=""
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Rajmahal location on Google Maps"
+                    title="Somavilas location on Google Maps — Jaipur"
                   />
                 </div>
               </Reveal>
@@ -221,14 +221,14 @@ export default function Contact() {
                     <div className="transit-row">
                       <span style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
                         <IconMapPin style={{ width: 18, height: 18, color: 'var(--c-gold)', flexShrink: 0 }} />
-                        <strong>Suratgarh City Centre</strong>
+                        <strong>Jaipur City Centre</strong>
                       </span>
                       <span>~5 min by car</span>
                     </div>
                     <div className="transit-row">
                       <span style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
                         <IconCompass style={{ width: 18, height: 18, color: 'var(--c-gold)', flexShrink: 0 }} />
-                        <strong>Sri Ganganagar</strong>
+                        <strong>Amber Fort / Amer</strong>
                       </span>
                       <span>~50 km</span>
                     </div>

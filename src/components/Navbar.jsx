@@ -54,11 +54,11 @@ export default function Navbar() {
       <div className="container nav__inner">
 
         {/* ── Brand ── */}
-        <NavLink to="/" className="nav__brand" aria-label="Rajmahal — Home">
+        <NavLink to="/" className="nav__brand" aria-label="Somavilas — Home">
           <BrandMark className="nav__mark" />
           <span className="nav__brand-text">
-            <span className="nav__brand-name">Rajmahal</span>
-            <span className="nav__brand-sub">Thakurji Baraat Ghar · Suratgarh</span>
+            <span className="nav__brand-name">Somavilas</span>
+            <span className="nav__brand-sub">Thakurji Baraat Ghar · Jaipur</span>
           </span>
         </NavLink>
 

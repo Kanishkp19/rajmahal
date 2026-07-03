@@ -1,19 +1,19 @@
-// All copy and structured data for Rajmahal — A Unit of Thakurji Baraat Ghar
-// Sourced from the property listing for Suratgarh, Sri Ganganagar, Rajasthan.
+// All copy and structured data for Somavilas — A Unit of Thakurji Baraat Ghar
+// Sourced from the property listing for Jaipur, Rajasthan.
 // Replace placeholder figures (phone/email) with the property's real contact details.
 
 export const hotel = {
-  name: 'Rajmahal',
+  name: 'Somavilas',
   unitOf: 'A Unit of Thakurji Baraat Ghar',
-  tagline: 'A Palace Address on the Thar',
-  city: 'Suratgarh',
-  region: 'Sri Ganganagar, Rajasthan',
+  tagline: 'A Palace Address in the Pink City',
+  city: 'Jaipur',
+  region: 'Rajasthan',
   address:
-    'Khasra No. 227/8, Suratgarh to Badopal Road, near JR School, Suratgarh, Sri Ganganagar, Rajasthan – 335804',
+    'NH-48, Tonk Road, Near Durgapura, Jaipur, Rajasthan – 302018',
   mapsEmbedUrl:
-    'https://www.google.com/maps?q=Rajmahal+Suratgarh+to+Badopal+Road+Suratgarh+Sri+Ganganagar+Rajasthan+335804&output=embed',
+    'https://www.google.com/maps?q=Somavilas+Jaipur+Rajasthan&output=embed',
   phone: '+91 98XXX XXXXX',
-  email: 'reservations@rajmahalsuratgarh.com',
+  email: 'reservations@somavilasjaipur.com',
   checkIn: '12:00 PM',
   checkOut: '11:00 AM',
   earlyCheckIn:
@@ -22,9 +22,9 @@ export const hotel = {
 
 export const transit = [
   {
-    name: 'Suratgarh Junction Railway Station',
+    name: 'Jaipur Junction Railway Station',
     mode: 'Railway',
-    distance: '3 km',
+    distance: '6 km',
   },
 ]
 
@@ -55,7 +55,7 @@ export const allAmenities = [
   {
     key: 'pool',
     title: 'Infinity Swimming Pool',
-    copy: 'The signature of Rajmahal — a long reflecting pool framed by sandstone jaali screens, open to guests through the day and lit gold after dark.',
+    copy: 'The signature of Somavilas — a long reflecting pool framed by sandstone jaali screens, open to guests through the day and lit gold after dark.',
   },
   {
     key: 'gym',
@@ -75,7 +75,7 @@ export const allAmenities = [
   {
     key: 'ac',
     title: 'Air Conditioning',
-    copy: 'Every room and suite is climate-controlled against the Thar\u2019s extremes.',
+    copy: 'Every room and suite is climate-controlled against Rajasthan\'s extremes.',
   },
   {
     key: 'safe',
@@ -85,7 +85,7 @@ export const allAmenities = [
   {
     key: 'bathtub',
     title: 'Soaking Tubs',
-    copy: 'Deep bathtubs in the Deluxe Room, Suite and Rajmahal Suite — a slow end to a long day on the road.',
+    copy: 'Deep bathtubs in the Deluxe Room, Suite and Somavilas Suite — a slow end to a long day on the road.',
   },
   {
     key: 'water',
@@ -105,7 +105,7 @@ export const allAmenities = [
   {
     key: 'garden',
     title: 'Courtyard Garden',
-    copy: 'A landscaped courtyard between the suites and the pool deck — the heart of Rajmahal in the evening.',
+    copy: 'A landscaped courtyard between the suites and the pool deck — the heart of Somavilas in the evening.',
   },
   {
     key: 'parking',
@@ -126,7 +126,7 @@ export const rooms = [
     beds: '1 Double Bed',
     baths: '1 Bathroom',
     description:
-      'A garden-facing room with warm sandstone tones and a private soaking tub — the most accessible way into Rajmahal.',
+      'A garden-facing room with warm sandstone tones and a private soaking tub — the most accessible way into Somavilas.',
     image: '/images/room-deluxe.jpg',
     amenities: ['Air Conditioning', 'Wi-Fi', 'Bathtub', 'TV', 'Mineral Water (on request)'],
     rate: 2863,
@@ -175,8 +175,8 @@ export const rooms = [
     badge: 'Early Check-In Available',
   },
   {
-    id: 'rajmahal-suite',
-    name: 'Rajmahal Suite',
+    id: 'somavilas-suite',
+    name: 'Somavilas Suite',
     view: 'Bay View',
     size: '800 sq.ft (74 sq.mt)',
     guests: 'Up to 6 Adults',
@@ -184,7 +184,7 @@ export const rooms = [
     baths: '5 Bathrooms',
     description:
       'The flagship of the property — five king-bedded rooms and three lounge areas across 800 sq.ft, with five bathrooms and round-the-clock hot water. Built for families and groups travelling together.',
-    image: '/images/room-rajmahal.jpg',
+    image: '/images/room-somavilas.jpg',
     amenities: ['Air Conditioning', 'TV', 'Hot & Cold Water', 'Toiletries', 'Mineral Water (on request)'],
     rate: 3814,
     taxes: 225,
@@ -204,7 +204,7 @@ export const galleryCategories = [
   { key: 'deluxe', label: 'Deluxe Room', count: 12 },
   { key: 'superdeluxe', label: 'Super Deluxe Room', count: 11, tall: true },
   { key: 'suite', label: 'Suite Room', count: 13 },
-  { key: 'rajmahalsuite', label: 'Rajmahal Suite', count: 16 },
+  { key: 'somavilassuite', label: 'Somavilas Suite', count: 16 },
   { key: 'courtyard', label: 'Courtyard & Garden', count: 12 },
   { key: 'gym', label: 'Fitness Room', count: 6 },
   { key: 'dining', label: 'Dining & Room Service', count: 12, tall: true },

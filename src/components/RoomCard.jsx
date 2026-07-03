@@ -3,7 +3,7 @@ import PalacePlate from './PalacePlate'
 import Reveal from './Reveal'
 import { IconBed, IconEye, IconRuler, IconUsers } from './icons'
 
-const TONES = { deluxe: 'sand', 'super-deluxe': 'gold', suite: 'maroon', 'rajmahal-suite': 'teal' }
+const TONES = { deluxe: 'sand', 'super-deluxe': 'gold', suite: 'maroon', 'somavilas-suite': 'teal' }
 
 export default function RoomCard({ room, delay = 0 }) {
   const isFlagship = room.flagship

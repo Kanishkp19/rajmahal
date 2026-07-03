@@ -28,19 +28,19 @@ export default function Home() {
           <Reveal delay={1} className="intro__copy">
             <span className="eyebrow">Our Story</span>
             <h2 className="display-2">
-              A Palace Address<br />on the <em>Suratgarh Road</em>
+              A Palace Address<br />in the <em>Pink City</em>
             </h2>
             <p className="lede">
-              Rajmahal stands where the city of Suratgarh gives way to open Thar
-              countryside — a property built in the language of Rajasthani
-              palace architecture, with sandstone tones, jharokha windows and
+              Somavilas stands where old Jaipur gives way to grand palace
+              architecture — a property built in the language of Rajasthani
+              heritage, with sandstone tones, jharokha windows and
               a long infinity pool at its centre.
             </p>
             <p className="body-text">
-              Operated as a unit of Thakurji Baraat Ghar, Rajmahal pairs four
+              Operated as a unit of Thakurji Baraat Ghar, Somavilas pairs four
               distinct room categories — from the Deluxe Room to the
-              800 sq.ft Rajmahal Suite — with the kind of unhurried service
-              that makes a long road trip across Rajasthan feel like an
+              800 sq.ft Somavilas Suite — with the kind of unhurried service
+              that makes a journey through Rajasthan feel like an
               occasion. Wi-Fi, air conditioning and round-the-clock room
               service run through every category; the infinity pool and
               gym are open to every guest.
@@ -56,7 +56,7 @@ export default function Home() {
               </div>
               <div>
                 <span className="stat__num">3 KM</span>
-                <span className="stat__label">To Suratgarh Junction</span>
+                <span className="stat__label">To Jaipur Junction</span>
               </div>
             </div>
           </Reveal>
@@ -87,11 +87,11 @@ export default function Home() {
           <div className="section-head row">
             <Reveal>
               <span className="eyebrow">Rooms &amp; Suites</span>
-              <h2 className="display-2">Four Ways to<br />Stay at Rajmahal</h2>
+              <h2 className="display-2">Four Ways to<br />Stay at Somavilas</h2>
             </Reveal>
             <Reveal delay={1}>
               <p className="lede" style={{ maxWidth: '34ch' }}>
-                From a garden-facing Deluxe Room to the five-bedroom Rajmahal
+                From a garden-facing Deluxe Room to the five-bedroom Somavilas
                 Suite — every category is room-only, climate controlled, and
                 a short walk from the pool deck.
               </p>
@@ -118,14 +118,14 @@ export default function Home() {
           </Reveal>
           <Reveal delay={1}>
             <h2 className="display-2" style={{ maxWidth: '20ch' }}>
-              Three Kilometres from Suratgarh Junction —<br />A World Away from the Highway
+              Six Kilometres from Jaipur Junction —<br />A World Away from the City
             </h2>
           </Reveal>
           <Reveal delay={2}>
             <p className="lede" style={{ margin: '0 auto' }}>
-              Khasra No. 227/8, Suratgarh to Badopal Road, Sri Ganganagar,
-              Rajasthan – 335804. Early check-in, airport transfers and
-              long-stay rates can be arranged on request.
+              NH-48, Tonk Road, Near Durgapura, Jaipur, Rajasthan – 302018.
+              Early check-in, airport transfers and long-stay rates can be
+              arranged on request.
             </p>
           </Reveal>
           <Reveal delay={3} className="cta-band__actions">

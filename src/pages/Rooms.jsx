@@ -10,7 +10,7 @@ export default function Rooms() {
       <PageHero
         crumb="Rooms & Suites"
         title="Four Categories, One Standard of Quiet"
-        lede="Every room at Rajmahal is air-conditioned, Wi-Fi-enabled and serviced around the clock. Rates are per night, room-only and non-refundable, inclusive of taxes and fees."
+        lede="Every room at Somavilas is air-conditioned, Wi-Fi-enabled and serviced around the clock. Rates are per night, room-only and non-refundable, inclusive of taxes and fees."
       />
 
       <section className="section section--sand">

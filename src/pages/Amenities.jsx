@@ -38,7 +38,7 @@ export default function Amenities() {
       <PageHero
         crumb="Amenities"
         title="Everything That Makes a Stay Feel Complete"
-        lede="From the infinity pool to the in-room electronic safe — a full account of what you find at Rajmahal, across every category of room."
+        lede="From the infinity pool to the in-room electronic safe — a full account of what you find at Somavilas, across every category of room."
       />
 
       {/* Full amenities grid */}
@@ -82,7 +82,7 @@ export default function Amenities() {
                 The Infinity Pool
               </h2>
               <p className="lede">
-                At the heart of Rajmahal is a long, mirror-still infinity pool —
+                At the heart of Somavilas is a long, mirror-still infinity pool —
                 framed by the palace on one side and open Rajasthani sky on
                 three others. Open to all guests from sunrise to last light.
               </p>
@@ -140,7 +140,7 @@ export default function Amenities() {
           </Reveal>
           <Reveal delay={1}>
             <h2 className="display-2" style={{ textAlign: 'center', maxWidth: '22ch' }}>
-              All of This is Waiting for You in Suratgarh.
+              All of This is Waiting for You in Jaipur.
             </h2>
           </Reveal>
           <Reveal delay={2} className="cta-band__actions">

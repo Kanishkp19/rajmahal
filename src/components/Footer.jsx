@@ -36,13 +36,13 @@ export default function Footer() {
             <div className="footer__brand-mark">
               <BrandMark />
               <span>
-                <span className="footer__brand-name" style={{ display: 'block' }}>Rajmahal</span>
+                <span className="footer__brand-name" style={{ display: 'block' }}>Somavilas</span>
                 <span className="footer__brand-sub">{hotel.unitOf}</span>
               </span>
             </div>
             <p style={{ fontSize: '0.92rem', fontWeight: 300 }}>
-              A palace-style heritage stay on the Suratgarh–Badopal Road — suites, an
-              infinity pool, and the quiet hospitality of the Thar.
+              A palace-style heritage stay on Tonk Road, Jaipur — suites, an
+              infinity pool, and the quiet hospitality of Rajasthan.
             </p>
           </div>
 
@@ -85,8 +85,8 @@ export default function Footer() {
         </div>
 
         <div className="footer__bottom">
-          <span>© {new Date().getFullYear()} Rajmahal — A Unit of Thakurji Baraat Ghar. Suratgarh, Rajasthan.</span>
-          <span>Khasra No. 227/8, Suratgarh–Badopal Road, Sri Ganganagar — 335804</span>
+          <span>© {new Date().getFullYear()} Somavilas — A Unit of Thakurji Baraat Ghar. Jaipur, Rajasthan.</span>
+          <span>NH-48, Tonk Road, Near Durgapura, Jaipur — 302018</span>
         </div>
       </div>
       <BackToTop />

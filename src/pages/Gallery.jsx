@@ -17,7 +17,7 @@ const TONES = {
   deluxe: 'sand',
   superdeluxe: 'gold',
   suite: 'maroon',
-  rajmahalsuite: 'teal',
+  somavilassuite: 'teal',
   courtyard: 'sand',
   gym: 'maroon',
   dining: 'gold'
@@ -29,7 +29,7 @@ const ICONS = {
   deluxe: IconBathtub,
   superdeluxe: IconBathtub,
   suite: IconBathtub,
-  rajmahalsuite: IconSparkle,
+  somavilassuite: IconSparkle,
   courtyard: IconLeaf,
   gym: IconGym,
   dining: IconRoomService
@@ -41,7 +41,7 @@ const IMAGES = {
   deluxe: '/images/room-deluxe.jpg',
   superdeluxe: '/images/room-superdeluxe.jpg',
   suite: '/images/room-suite.jpg',
-  rajmahalsuite: '/images/room-rajmahal.jpg',
+  somavilassuite: '/images/room-somavilas.jpg',
   courtyard: '/images/courtyard.jpg',
   gym: '/images/gym.jpg',
   dining: '/images/dining.jpg'
@@ -78,7 +78,7 @@ export default function Gallery() {
     <>
       <PageHero
         crumb="Gallery"
-        title="114 Photographs of Rajmahal"
+        title="114 Photographs of Somavilas"
         lede="An edited selection from the property's full photo archive — the facade, suites, infinity pool, courtyard garden, gym and dining."
       />
 
@@ -97,7 +97,7 @@ export default function Gallery() {
                 <strong style={{ fontFamily: 'var(--font-label)', fontSize: '0.7rem', letterSpacing: '0.2em', textTransform: 'uppercase', display: 'block', marginBottom: 6, color: 'var(--c-maroon)' }}>
                   Image Placeholder Notice
                 </strong>
-                These tiles hold the gallery structure for all {galleryCategories.reduce((s, c) => s + c.count, 0)} photographs in the Rajmahal archive. Replace each{' '}
+                These tiles hold the gallery structure for all {galleryCategories.reduce((s, c) => s + c.count, 0)} photographs in the Somavilas archive. Replace each{' '}
                 <code style={{ fontFamily: 'monospace', fontSize: '0.85em', background: 'rgba(0,0,0,0.06)', padding: '2px 5px' }}>
                   PalacePlate
                 </code>{' '}
